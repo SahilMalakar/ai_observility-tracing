@@ -1,0 +1,20 @@
+streamlit
+langchain
+langgraph
+langgraph-checkpoint-sqlite
+faiss-cpu
+sqlite-vec
+pypdf
+duckduckgo_search
+youtube-transcript-api
+python-dotenv
+tiktoken
+pandas          # DataFrames/CSV processing
+numpy           # Numerical operations
+SQLAlchemy      # SQLAlchemy ORM
+GitPython       # Git repository operations
+lxml            # XML/HTML parsing
+sentence-transformers
+langchain-text-splitters
+tavily-python
+langchain-classic
